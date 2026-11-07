@@ -1,4 +1,4 @@
-"""CoDE framework: the Cost of Delayed Grid Energization for large loads such as AI data centers.
+"""CoDE framework: the Cost of Delayed Energization for large loads such as AI data centers.
 
 Present-value accounting of a delay before first usable grid service, kept separately
 for the developer (private), the utility and its ratepayers, and society, with delay cost
