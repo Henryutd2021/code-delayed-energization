@@ -4,7 +4,7 @@ Author: [Honglin Li](https://henryutd2021.github.io/)
 
 A documented, runnable implementation of the framework in:
 
-> Honglin Li and Buxin She. **Quantifying the Cost of Delayed Energization (CoDE) for AI Data Centers.** *2026 North American Power Symposium (NAPS)*, accepted.
+> Honglin Li and Buxin She. **Quantifying the Cost of Delayed Energization (CoDE) for AI Data Centers.** *2026 58th North American Power Symposium (NAPS)*, pp. 1–6, 2026. [doi:10.1109/naps73692.2026.11800352](https://doi.org/10.1109/naps73692.2026.11800352)
 
 Grid interconnection has become a binding constraint on large data-center projects. CoDE prices the interval that a planned large load spends waiting for its first usable grid service. It maps the delayed IT capacity to grid MW and interconnection MVA, and it keeps the delay cost in three separate accounts: the developer (private), the utility and its ratepayers, and society. Two metrics make the results comparable across project sizes, delays and mitigation options: the delay cost intensity (DCI) and the break-even acceleration payment (BEAP). A net-benefit test states when the accounts may be combined.
 
@@ -86,7 +86,7 @@ print(net_benefit(option.private, option.ratepayer, implementation_cost=50e6, ad
 
 ## What this repository does not contain
 
-This repository presents the modelling framework. It does not contain the code, the parameter files or the results used for the accepted article. For the article's results, see the article.
+This repository presents the modelling framework. It does not contain the code, the parameter files or the results used for the published article. For the article's results, see the article.
 
 ## Citation
 

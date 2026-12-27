@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the article below (preferred citation) and this software."
 title: "CoDE framework: the Cost of Delayed Energization for AI data centers"
-version: "1.0.2"
+version: "1.0.3"
 repository-code: "https://github.com/Henryutd2021/code-delayed-energization"
 license: MIT
 authors:
@@ -23,6 +23,8 @@ preferred-citation:
     - family-names: She
       given-names: Buxin
   title: "Quantifying the Cost of Delayed Energization (CoDE) for AI Data Centers"
-  collection-title: "2026 North American Power Symposium (NAPS)"
+  collection-title: "2026 58th North American Power Symposium (NAPS)"
   year: 2026
-  notes: "Accepted; DOI not yet assigned."
+  start: 1
+  end: 6
+  doi: 10.1109/naps73692.2026.11800352
